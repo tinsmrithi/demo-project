@@ -69,3 +69,5 @@ NOTES FOR STAKEHOLDER REPORT
   bury it, proactive disclosure builds trust.
 - Flag NB-405 vendor escalation as an action item requiring leadership input.
 - Velocity is healthy — 32 pts vs 30 avg is a positive signal worth noting.
+
+Some changes are made for testing purpose.
