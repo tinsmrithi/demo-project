@@ -17,6 +17,7 @@
 | `Docs/pr-description.md` | Added | Canonical PR description file used as the `--body-file` for `gh pr create`. |
 | `.claude/commands/pull-request.md` | Added | Canonical slash-command guidance for generating and creating PRs from latest changes. |
 | `.claude/commands/create-pr.md` | Modified | Converted to an alias that points to `pull-request.md` to prevent instruction drift. |
+| `.claude/commands/PR-creation` | Added | Alias entry point that delegates to `pull-request.md` for PR generation. |
 | `readme.md` | Added | Command usage guidance for PR generation and GitHub CLI PR creation. |
 | `api-response.json` | Added | Sample API response captured from jsonplaceholder posts/1. |
 | `claude.md` | Modified | Updated project instructions. |
