@@ -1,5 +1,5 @@
 ## PR Title
-`Add temperature converter, code review, and PR workflow improvements`
+`PR creation optimization`
 
 ## Summary
 - Added a temperature converter module with validated Celsius/Fahrenheit conversions, full type hints, and clear exception handling.
