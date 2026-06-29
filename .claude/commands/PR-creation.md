@@ -173,12 +173,13 @@ Co-Authored-By: GitHub Copilot <noreply@github.com>"
 > ─────────────────────────────────────────────
 > Shall I push and create the PR? (yes / no)
 > ```
-> **Do not run `git push` or `gh pr create` until the user approves.**
+> **Do not run `git push` until the user approves.**
 Push:
 ```bash
 git push -u origin feature/JIRA-123-short-description
 ```
 ---
+> **Do not run `gh pr create` until the user approves.**
 Phase 5: Create Pull Request
 ```bash
 gh pr create \
@@ -201,9 +202,10 @@ Number: 123
 ---
 Acceptance Checklist
 [ ] PR description explains intent, scope, and files changed
-[ ] All new Apex classes have test classes
 [ ] Tests passing and coverage ≥ 75%
 [ ] Staged with specific file paths (not `git add -A`)
 [ ] Conventional commit format used
 [ ] Jira reference included in description and commit
-[ ] Screenshots included for any LWC changes
+[ ] Documentation updated (if applicable)
+[ ] No breaking changes
+[ ] No sensitive data exposed
