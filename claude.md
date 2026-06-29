@@ -64,3 +64,48 @@ test generation, code review, and PR creation using Claude Code.
 - Professional and respectful tone
 - Focus on constructive feedback and continuous improvement
 - Encourage learning and growth through AI-assisted development
+
+<!-- SDLC Plugin Context Start -->
+## SDLC Pipeline Context
+
+### Organisation
+- **Name**: EPAM Systems (`epam`)
+- **Short**: `EPAM`
+- **Namespace**: `@epam`
+- **Contact domain**: `epam.com`
+- **Description**: Global software engineering and IT consulting services
+- **Industry**: Technology / IT Services
+- **Brand / product**: `demo-project`
+
+### Tech Stack
+- **Language**: Python 3.10+
+- **Cloud**: AWS
+- **CI/CD**: GitHub Actions
+- **Monorepo tool**: None
+- **Feature flags**: None
+
+### Ticket Conventions
+- **System**: GitHub Issues
+- **Prefix**: `GH`
+- **Branch naming**: `feature/GH-<number>-short-description`
+- **PR naming**: `[GH-<number>] Short description`
+
+### Org Context Files
+All organisation-specific context for SDLC skills lives in `.claude/sdlc/`.
+Skills resolve context in this order: project-side `.claude/sdlc/org-*.md` → plugin defaults.
+
+| File | Purpose |
+|------|---------|
+| `org-tech-patterns.md` | AWS compute, DB, storage, messaging, IaC choices |
+| `org-code-standards.md` | Python version, linting, formatting, naming, coverage |
+| `org-security.md` | IAM, secrets, container security, compliance |
+| `org-security-runtime.md` | Input validation, injection prevention, logging rules |
+| `org-risk-catalog.md` | Industry and product-level risk register |
+| `org-verification.md` | Test commands, frameworks, coverage thresholds, smoke tests |
+| `org-review-checklist.md` | Python, AWS, and security review checklist |
+| `org-test-patterns.md` | pytest patterns, mocking discipline, fixture management |
+| `org-code-patterns.md` | Layered architecture, error handling, retry, constants |
+| `org-dependencies.md` | Approved packages, license policy, vulnerability scanning |
+| `org-context-questions.md` | Discovery questions for requirements and architecture phases |
+| `org-services.md` | Application and AWS service catalog |
+<!-- SDLC Plugin Context End -->
